@@ -4,9 +4,9 @@
 	"authors": ["David Cruz <david@bycruz.dev>"],
 	"version": "0.1.1",
 	"dependencies": {
-		"fs": { "git": "https://github.com/lde-org/fs" },
-		"path": { "git": "https://github.com/lde-org/path" },
-		"deflate-sys": { "version": "^0.1.1" }
+		"fs": { "version": "^0.3.7" },
+		"path": { "version": "^0.1.1" },
+		"deflate-sys": { "version": "^0.1.2" }
 	},
 	"devDependencies": {
 		"lde-test": { "git": "https://github.com/lde-org/lde" },
