@@ -2,11 +2,11 @@
 	"name": "archive",
 	"description": "Archive extraction and creation library. Supports zip and tar.",
 	"authors": ["David Cruz <david@bycruz.dev>"],
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"dependencies": {
 		"fs": { "git": "https://github.com/lde-org/fs" },
 		"path": { "git": "https://github.com/lde-org/path" },
-		"deflate-sys": { "git": "https://github.com/lde-org/deflate-sys" }
+		"deflate-sys": { "version": "^0.1.1" }
 	},
 	"devDependencies": {
 		"lde-test": { "git": "https://github.com/lde-org/lde" },
